@@ -1,0 +1,717 @@
+{
+  "metadata": {
+    "judul": "Optimasi Urutan Pemeriksaan dan Diagnosis Kerusakan Laptop Mati Total pada Salman Komputer Menggunakan Metode Backward Chaining dan Algoritma A*",
+    "kelompok": "Kelompok 4, Kelas A, S1 Teknik Informatika UMMI",
+    "jumlah_simpul": 24,
+    "jumlah_sisi": 51,
+    "jumlah_fakta": 18,
+    "jumlah_aturan": 18,
+    "runs_per_scenario": 3000
+  },
+  "verifikasi_heuristik": {
+    "admissible": true,
+    "consistent": true,
+    "all_h_star_match": true,
+    "passed": true,
+    "total_admissible_checks": 168,
+    "total_consistent_checks": 160,
+    "admissible_violations": [],
+    "consistent_violations": [],
+    "h_star_summary": {
+      "G1": {
+        "h_N0": 4,
+        "h_star_N0": 5,
+        "ref_h_star_N0": 5,
+        "match_ref": true
+      },
+      "G2": {
+        "h_N0": 7,
+        "h_star_N0": 8,
+        "ref_h_star_N0": 8,
+        "match_ref": true
+      },
+      "G3": {
+        "h_N0": 8,
+        "h_star_N0": 10,
+        "ref_h_star_N0": 10,
+        "match_ref": true
+      },
+      "G4": {
+        "h_N0": 11,
+        "h_star_N0": 13,
+        "ref_h_star_N0": 13,
+        "match_ref": true
+      },
+      "G5": {
+        "h_N0": 34,
+        "h_star_N0": 42,
+        "ref_h_star_N0": 42,
+        "match_ref": true
+      },
+      "G6": {
+        "h_N0": 34,
+        "h_star_N0": 42,
+        "ref_h_star_N0": 42,
+        "match_ref": true
+      },
+      "G7": {
+        "h_N0": 33,
+        "h_star_N0": 41,
+        "ref_h_star_N0": 41,
+        "match_ref": true
+      }
+    }
+  },
+  "benchmark_searching": {
+    "runs_per_scenario": 3000,
+    "all_match_tabel_12": true,
+    "results": [
+      {
+        "skenario": "S1",
+        "tujuan": "G2",
+        "algoritma": "BFS",
+        "jalur": [
+          "N0",
+          "N1",
+          "N2",
+          "G2"
+        ],
+        "jalur_str": "N0→N1→N2→G2",
+        "path_cost_menit": 10,
+        "path_cost_rupiah": 20000,
+        "path_cost_str": "10 mnt (Rp20.000)",
+        "simpul_diekspansi": 21,
+        "waktu_ms": 0.0262,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 10,
+        "referensi_simpul": 21
+      },
+      {
+        "skenario": "S1",
+        "tujuan": "G2",
+        "algoritma": "UCS",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "G2"
+        ],
+        "jalur_str": "N0→N3→N4→G2",
+        "path_cost_menit": 8,
+        "path_cost_rupiah": 16000,
+        "path_cost_str": "8 mnt (Rp16.000)",
+        "simpul_diekspansi": 8,
+        "waktu_ms": 0.0468,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 8,
+        "referensi_simpul": 8
+      },
+      {
+        "skenario": "S1",
+        "tujuan": "G2",
+        "algoritma": "A*",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "G2"
+        ],
+        "jalur_str": "N0→N3→N4→G2",
+        "path_cost_menit": 8,
+        "path_cost_rupiah": 16000,
+        "path_cost_str": "8 mnt (Rp16.000)",
+        "simpul_diekspansi": 6,
+        "waktu_ms": 0.0297,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 8,
+        "referensi_simpul": 6
+      },
+      {
+        "skenario": "S1",
+        "tujuan": "G2",
+        "algoritma": "BC+A*",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "G2"
+        ],
+        "jalur_str": "N0→N3→N4→G2",
+        "path_cost_menit": 8,
+        "path_cost_rupiah": 16000,
+        "path_cost_str": "8 mnt (Rp16.000)",
+        "simpul_diekspansi": 4,
+        "waktu_ms": 0.01,
+        "blocked": [
+          "N1",
+          "N5",
+          "N6"
+        ],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 8,
+        "referensi_simpul": 4,
+        "hemat_waktu_vs_bfs_pct": 20.0,
+        "hemat_simpul_vs_ucs_pct": 50.0,
+        "blocked_sesuai_tabel_10": true
+      },
+      {
+        "skenario": "S2",
+        "tujuan": "G4",
+        "algoritma": "BFS",
+        "jalur": [
+          "N0",
+          "N7",
+          "G4"
+        ],
+        "jalur_str": "N0→N7→G4",
+        "path_cost_menit": 35,
+        "path_cost_rupiah": 70000,
+        "path_cost_str": "35 mnt (Rp70.000)",
+        "simpul_diekspansi": 14,
+        "waktu_ms": 0.0111,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 35,
+        "referensi_simpul": 14
+      },
+      {
+        "skenario": "S2",
+        "tujuan": "G4",
+        "algoritma": "UCS",
+        "jalur": [
+          "N0",
+          "N3",
+          "N6",
+          "G4"
+        ],
+        "jalur_str": "N0→N3→N6→G4",
+        "path_cost_menit": 13,
+        "path_cost_rupiah": 26000,
+        "path_cost_str": "13 mnt (Rp26.000)",
+        "simpul_diekspansi": 13,
+        "waktu_ms": 0.028,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 13,
+        "referensi_simpul": 13
+      },
+      {
+        "skenario": "S2",
+        "tujuan": "G4",
+        "algoritma": "A*",
+        "jalur": [
+          "N0",
+          "N3",
+          "N6",
+          "G4"
+        ],
+        "jalur_str": "N0→N3→N6→G4",
+        "path_cost_menit": 13,
+        "path_cost_rupiah": 26000,
+        "path_cost_str": "13 mnt (Rp26.000)",
+        "simpul_diekspansi": 4,
+        "waktu_ms": 0.0117,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 13,
+        "referensi_simpul": 4
+      },
+      {
+        "skenario": "S2",
+        "tujuan": "G4",
+        "algoritma": "BC+A*",
+        "jalur": [
+          "N0",
+          "N3",
+          "N6",
+          "G4"
+        ],
+        "jalur_str": "N0→N3→N6→G4",
+        "path_cost_menit": 13,
+        "path_cost_rupiah": 26000,
+        "path_cost_str": "13 mnt (Rp26.000)",
+        "simpul_diekspansi": 4,
+        "waktu_ms": 0.0101,
+        "blocked": [
+          "N1",
+          "N2",
+          "N5",
+          "N9"
+        ],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 13,
+        "referensi_simpul": 4,
+        "hemat_waktu_vs_bfs_pct": 62.9,
+        "hemat_simpul_vs_ucs_pct": 69.2,
+        "blocked_sesuai_tabel_10": true
+      },
+      {
+        "skenario": "S3",
+        "tujuan": "G5",
+        "algoritma": "BFS",
+        "jalur": [
+          "N0",
+          "N10",
+          "G5"
+        ],
+        "jalur_str": "N0→N10→G5",
+        "path_cost_menit": 74,
+        "path_cost_rupiah": 148000,
+        "path_cost_str": "74 mnt (Rp148.000)",
+        "simpul_diekspansi": 19,
+        "waktu_ms": 0.0193,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 74,
+        "referensi_simpul": 19
+      },
+      {
+        "skenario": "S3",
+        "tujuan": "G5",
+        "algoritma": "UCS",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "N9",
+          "N10",
+          "N11",
+          "N14",
+          "G5"
+        ],
+        "jalur_str": "N0→N3→N4→N9→N10→N11→N14→G5",
+        "path_cost_menit": 42,
+        "path_cost_rupiah": 84000,
+        "path_cost_str": "42 mnt (Rp84.000)",
+        "simpul_diekspansi": 23,
+        "waktu_ms": 0.1408,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 42,
+        "referensi_simpul": 23
+      },
+      {
+        "skenario": "S3",
+        "tujuan": "G5",
+        "algoritma": "A*",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "N9",
+          "N10",
+          "N11",
+          "N14",
+          "G5"
+        ],
+        "jalur_str": "N0→N3→N4→N9→N10→N11→N14→G5",
+        "path_cost_menit": 42,
+        "path_cost_rupiah": 84000,
+        "path_cost_str": "42 mnt (Rp84.000)",
+        "simpul_diekspansi": 23,
+        "waktu_ms": 0.1116,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 42,
+        "referensi_simpul": 23
+      },
+      {
+        "skenario": "S3",
+        "tujuan": "G5",
+        "algoritma": "BC+A*",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "N9",
+          "N10",
+          "N11",
+          "N14",
+          "G5"
+        ],
+        "jalur_str": "N0→N3→N4→N9→N10→N11→N14→G5",
+        "path_cost_menit": 42,
+        "path_cost_rupiah": 84000,
+        "path_cost_str": "42 mnt (Rp84.000)",
+        "simpul_diekspansi": 12,
+        "waktu_ms": 0.0529,
+        "blocked": [
+          "N1",
+          "N2",
+          "N5",
+          "N6",
+          "N8",
+          "N13",
+          "N16"
+        ],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 42,
+        "referensi_simpul": 12,
+        "hemat_waktu_vs_bfs_pct": 43.2,
+        "hemat_simpul_vs_ucs_pct": 47.8,
+        "blocked_sesuai_tabel_10": true
+      },
+      {
+        "skenario": "S4",
+        "tujuan": "G6",
+        "algoritma": "BFS",
+        "jalur": [
+          "N0",
+          "N7",
+          "G6"
+        ],
+        "jalur_str": "N0→N7→G6",
+        "path_cost_menit": 52,
+        "path_cost_rupiah": 104000,
+        "path_cost_str": "52 mnt (Rp104.000)",
+        "simpul_diekspansi": 15,
+        "waktu_ms": 0.0207,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 52,
+        "referensi_simpul": 15
+      },
+      {
+        "skenario": "S4",
+        "tujuan": "G6",
+        "algoritma": "UCS",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "N9",
+          "N10",
+          "N12",
+          "N15",
+          "G6"
+        ],
+        "jalur_str": "N0→N3→N4→N9→N10→N12→N15→G6",
+        "path_cost_menit": 42,
+        "path_cost_rupiah": 84000,
+        "path_cost_str": "42 mnt (Rp84.000)",
+        "simpul_diekspansi": 24,
+        "waktu_ms": 0.0693,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 42,
+        "referensi_simpul": 24
+      },
+      {
+        "skenario": "S4",
+        "tujuan": "G6",
+        "algoritma": "A*",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "N9",
+          "N10",
+          "N12",
+          "N15",
+          "G6"
+        ],
+        "jalur_str": "N0→N3→N4→N9→N10→N12→N15→G6",
+        "path_cost_menit": 42,
+        "path_cost_rupiah": 84000,
+        "path_cost_str": "42 mnt (Rp84.000)",
+        "simpul_diekspansi": 23,
+        "waktu_ms": 0.0528,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 42,
+        "referensi_simpul": 23
+      },
+      {
+        "skenario": "S4",
+        "tujuan": "G6",
+        "algoritma": "BC+A*",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "N9",
+          "N10",
+          "N12",
+          "N15",
+          "G6"
+        ],
+        "jalur_str": "N0→N3→N4→N9→N10→N12→N15→G6",
+        "path_cost_menit": 42,
+        "path_cost_rupiah": 84000,
+        "path_cost_str": "42 mnt (Rp84.000)",
+        "simpul_diekspansi": 12,
+        "waktu_ms": 0.0272,
+        "blocked": [
+          "N1",
+          "N2",
+          "N5",
+          "N6",
+          "N8",
+          "N13",
+          "N14",
+          "N16"
+        ],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 42,
+        "referensi_simpul": 12,
+        "hemat_waktu_vs_bfs_pct": 19.2,
+        "hemat_simpul_vs_ucs_pct": 50.0,
+        "blocked_sesuai_tabel_10": true
+      },
+      {
+        "skenario": "S5",
+        "tujuan": "G7",
+        "algoritma": "BFS",
+        "jalur": [
+          "N0",
+          "N10",
+          "G7"
+        ],
+        "jalur_str": "N0→N10→G7",
+        "path_cost_menit": 76,
+        "path_cost_rupiah": 152000,
+        "path_cost_str": "76 mnt (Rp152.000)",
+        "simpul_diekspansi": 20,
+        "waktu_ms": 0.0145,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 76,
+        "referensi_simpul": 20
+      },
+      {
+        "skenario": "S5",
+        "tujuan": "G7",
+        "algoritma": "UCS",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "N9",
+          "N10",
+          "N12",
+          "N13",
+          "G7"
+        ],
+        "jalur_str": "N0→N3→N4→N9→N10→N12→N13→G7",
+        "path_cost_menit": 41,
+        "path_cost_rupiah": 82000,
+        "path_cost_str": "41 mnt (Rp82.000)",
+        "simpul_diekspansi": 22,
+        "waktu_ms": 0.057,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 41,
+        "referensi_simpul": 22
+      },
+      {
+        "skenario": "S5",
+        "tujuan": "G7",
+        "algoritma": "A*",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "N9",
+          "N10",
+          "N12",
+          "N13",
+          "G7"
+        ],
+        "jalur_str": "N0→N3→N4→N9→N10→N12→N13→G7",
+        "path_cost_menit": 41,
+        "path_cost_rupiah": 82000,
+        "path_cost_str": "41 mnt (Rp82.000)",
+        "simpul_diekspansi": 20,
+        "waktu_ms": 0.0453,
+        "blocked": [],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 41,
+        "referensi_simpul": 20
+      },
+      {
+        "skenario": "S5",
+        "tujuan": "G7",
+        "algoritma": "BC+A*",
+        "jalur": [
+          "N0",
+          "N3",
+          "N4",
+          "N9",
+          "N10",
+          "N12",
+          "N13",
+          "G7"
+        ],
+        "jalur_str": "N0→N3→N4→N9→N10→N12→N13→G7",
+        "path_cost_menit": 41,
+        "path_cost_rupiah": 82000,
+        "path_cost_str": "41 mnt (Rp82.000)",
+        "simpul_diekspansi": 12,
+        "waktu_ms": 0.0294,
+        "blocked": [
+          "N1",
+          "N2",
+          "N5",
+          "N6",
+          "N8",
+          "N14"
+        ],
+        "sesuai_tabel_12": true,
+        "referensi_cost": 41,
+        "referensi_simpul": 12,
+        "hemat_waktu_vs_bfs_pct": 46.1,
+        "hemat_simpul_vs_ucs_pct": 45.5,
+        "blocked_sesuai_tabel_10": true
+      }
+    ]
+  },
+  "unit_test_reasoning": {
+    "total": 10,
+    "passed": 10,
+    "accuracy_pct": 100.0,
+    "all_passed": true,
+    "results": [
+      {
+        "kasus": "K1",
+        "hipotesis": "G1",
+        "fakta_masukan": "F1=mati, F2=drop_0v, F18=mati",
+        "hasil_sistem": "G1 (R1, R2)",
+        "diharapkan": "G1",
+        "aturan_terbukti": [
+          "R1",
+          "R2"
+        ],
+        "diharapkan_aturan": [
+          "R1",
+          "R2"
+        ],
+        "sesuai": true
+      },
+      {
+        "kasus": "K2",
+        "hipotesis": "G2",
+        "fakta_masukan": "F2=normal_19v, F3=normal, F4=menyala",
+        "hasil_sistem": "G2 (R4)",
+        "diharapkan": "G2",
+        "aturan_terbukti": [
+          "R4"
+        ],
+        "diharapkan_aturan": [
+          "R4"
+        ],
+        "sesuai": true
+      },
+      {
+        "kasus": "K3",
+        "hipotesis": "G2",
+        "fakta_masukan": "F2=normal_19v, F3=longgar_hangus, F4=tetap_mati",
+        "hasil_sistem": "G2 (R3)",
+        "diharapkan": "G2",
+        "aturan_terbukti": [
+          "R3"
+        ],
+        "diharapkan_aturan": [
+          "R3"
+        ],
+        "sesuai": true
+      },
+      {
+        "kasus": "K4",
+        "hipotesis": "G3",
+        "fakta_masukan": "F2=normal_19v, F4=tetap_mati, F5=menyala",
+        "hasil_sistem": "G3 (R6)",
+        "diharapkan": "G3",
+        "aturan_terbukti": [
+          "R6"
+        ],
+        "diharapkan_aturan": [
+          "R6"
+        ],
+        "sesuai": true
+      },
+      {
+        "kasus": "K5",
+        "hipotesis": "G4",
+        "fakta_masukan": "F2=normal_19v, F4=tetap_mati, F7=menyala",
+        "hasil_sistem": "G4 (R9)",
+        "diharapkan": "G4",
+        "aturan_terbukti": [
+          "R9"
+        ],
+        "diharapkan_aturan": [
+          "R9"
+        ],
+        "sesuai": true
+      },
+      {
+        "kasus": "K6",
+        "hipotesis": "G5",
+        "fakta_masukan": "F2=normal_19v, F11=hilang_drop, F13=hilang_drop",
+        "hasil_sistem": "G5 (R11)",
+        "diharapkan": "G5",
+        "aturan_terbukti": [
+          "R11"
+        ],
+        "diharapkan_aturan": [
+          "R11"
+        ],
+        "sesuai": true
+      },
+      {
+        "kasus": "K7",
+        "hipotesis": "G6",
+        "fakta_masukan": "F11=hilang_drop, F12=short_mendekati_0, F15=kapasitor_mosfet_b+",
+        "hasil_sistem": "G6 (R14)",
+        "diharapkan": "G6",
+        "aturan_terbukti": [
+          "R14"
+        ],
+        "diharapkan_aturan": [
+          "R14"
+        ],
+        "sesuai": true
+      },
+      {
+        "kasus": "K8",
+        "hipotesis": "G7",
+        "fakta_masukan": "F11=normal_19v, F12=normal, F14=hilang_drop",
+        "hasil_sistem": "G7 (R17)",
+        "diharapkan": "G7",
+        "aturan_terbukti": [
+          "R17"
+        ],
+        "diharapkan_aturan": [
+          "R17"
+        ],
+        "sesuai": true
+      },
+      {
+        "kasus": "K9",
+        "hipotesis": "G7",
+        "fakta_masukan": "F14=normal, F16=gagal, F17=gagal",
+        "hasil_sistem": "G7 (R18)",
+        "diharapkan": "G7",
+        "aturan_terbukti": [
+          "R18"
+        ],
+        "diharapkan_aturan": [
+          "R18"
+        ],
+        "sesuai": true
+      },
+      {
+        "kasus": "K10",
+        "hipotesis": "G6",
+        "fakta_masukan": "F2=normal_19v, F12=normal, F15=tidak_ada",
+        "hasil_sistem": "Tidak terbukti",
+        "diharapkan": "Tidak terbukti",
+        "aturan_terbukti": [],
+        "diharapkan_aturan": [],
+        "sesuai": true
+      }
+    ]
+  }
+}
